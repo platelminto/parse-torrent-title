@@ -144,7 +144,7 @@ def try_site(self):
 # If this match starts like the language one did, the only match for language
 # and subtitles is a list of langs directly followed by a subs-string. When this
 # is true, they would both match on it, but what it likely means is that all the
-# langs are language, and the subs string just indicates the existance of subtitles.
+# langs are language, and the subs string just indicates the existence of subtitles.
 # (e.g. Ita.Eng.MSubs would match Ita and Eng for language and subs - this makes
 # subs only become MSubs, and leaves language as Ita and Eng)
 def fix_same_subtitles_language_match(self):
